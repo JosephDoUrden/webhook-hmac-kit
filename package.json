@@ -117,7 +117,7 @@
     "@vitest/coverage-v8": "^5.0.5",
     "fast-check": "4.11.0",
     "tsup": "^9.0.0",
-    "typescript": "^5.5.0",
+    "typescript": "^7.1.2",
     "vite": "^8.3.5",
     "vitest": "^5.0.5"
   }
